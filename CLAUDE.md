@@ -8,7 +8,7 @@ Auto-updating DeFi stablecoin yield comparison dashboard. Fetches APY data from 
 |-------------|-----|
 | Live | https://lopushokbot.github.io/portfolio-dashboard/apy_dashboard.html |
 | GitHub | https://github.com/lopushokbot/portfolio-dashboard |
-| Local path | `/Users/iibot/Documents/ppppp/workspace/apy-dashboard/` |
+| Local path | `/Users/iibot/hub/projects/apy-dashboard/` |
 
 ## Tech Stack
 - Python 3 (stdlib only — `urllib`, `json`, `concurrent.futures`)
