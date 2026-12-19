@@ -5,7 +5,7 @@
 ## Quick Reference
 | Task | Command / Steps |
 |------|----------------|
-| Generate dashboard locally | `cd /Users/iibot/Documents/ppppp/workspace/apy-dashboard && python scripts/generate_dashboard.py` |
+| Generate dashboard locally | `cd /Users/iibot/hub/projects/apy-dashboard && python scripts/generate_dashboard.py` |
 | Deploy manually | Generate, then `git add apy_dashboard.html && git commit && git push` |
 | Check GitHub Action | `gh run list -R lopushokbot/portfolio-dashboard --limit 5` |
 | View live site | https://lopushokbot.github.io/portfolio-dashboard/apy_dashboard.html |
@@ -26,7 +26,7 @@
 ### Steps
 1. Run the generator script:
    ```bash
-   cd /Users/iibot/Documents/ppppp/workspace/portfolio-dashboard
+   cd /Users/iibot/hub/projects/apy-dashboard
    python scripts/generate_dashboard.py
    ```
 2. Script fetches all 8 APIs in parallel using ThreadPoolExecutor (Aave V4 adds no fetch — it reuses the DefiLlama /pools response, same as Fluid & Jupiter)
